@@ -1,2 +1,2 @@
 # pair-recipes
-Task 6 Github tutorial Ketan contribution
+Task 6 Github tutorial - Luises Messs
